@@ -1,0 +1,37 @@
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  
+
+  animation-name: moveSquare;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes moveSquare {
+  0% {
+    transform: translate(0, 0);
+    background-color: red;
+  }
+
+  25% {
+    transform: translate(300px, 0);
+    background-color: yellow;
+  }
+
+  50% {
+    transform: translate(300px, 300px);
+    background-color: green;
+  }
+
+  75% {
+    transform: translate(0, 300px);
+    background-color: blue;
+  }
+
+  100% {
+    transform: translate(0, 0);
+    background-color: red;
+  }
+}
